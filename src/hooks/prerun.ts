@@ -23,6 +23,7 @@ import { SfProject, Org, ConfigAggregator } from '@salesforce/core';
 import Debug from 'debug';
 import { Optional } from '@salesforce/ts-types';
 import { getCurrentStateFolderFilePath } from '../utils/stateFolderHandler.js';
+import { getTargetOrgFromArgv } from '../utils/argv.js';
 
 const ux = new Ux();
 
@@ -30,25 +31,9 @@ async function getConnectionFromArgv(argv: string[]): Promise<{
   username: Optional<string>;
   instanceUrl: string;
 }> {
-  let aliasOrUsername: string | undefined = '';
-  while (argv.length && aliasOrUsername?.length === 0) {
-    const input = argv.shift();
-    if (
-      input?.startsWith('-u') ??
-      input?.startsWith('--targetusername') ??
-      input?.startsWith('-o') ??
-      input?.startsWith('--target-org')
-    ) {
-      const i = input.indexOf('=');
-      if (i !== -1) {
-        aliasOrUsername = input.slice(i + 1, input.length);
-      } else {
-        aliasOrUsername = argv.shift();
-      }
-    }
-  }
+  let aliasOrUsername = getTargetOrgFromArgv(argv);
 
-  if (aliasOrUsername?.length === 0) {
+  if (!aliasOrUsername) {
     try {
       const aggregator = await ConfigAggregator.create();
       const targetOrg = aggregator.getPropertyValue('target-org');
@@ -115,6 +100,10 @@ export const prerun: Hook<'prerun'> = async function (options) {
           } catch (error) {
             debug(error);
             localServerMaxRevisionCounter = 0;
+          }
+          // without a terminal nobody can answer and the pending prompt would end the process
+          if (!process.stdin.isTTY) {
+            return;
           }
           const answer = await prompts.confirm({
             message: StandardColors.info(
