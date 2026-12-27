@@ -1,3 +1,10 @@
+## [2.0.21](https://github.com/jayree/sfdx-plugin-source/compare/2.0.20...2.0.21) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump @oclif/core from 5.1.12 to 5.1.20 ([#1712](https://github.com/jayree/sfdx-plugin-source/issues/1712)) ([e092722](https://github.com/jayree/sfdx-plugin-source/commit/e09272288a7a28436af567189cf07bd7064cb78d))
+
 ## [2.0.20](https://github.com/jayree/sfdx-plugin-source/compare/v2.0.19...2.0.20) (2026-12-27)
 
 
