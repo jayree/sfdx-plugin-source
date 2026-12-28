@@ -1,3 +1,10 @@
+## [2.0.28](https://github.com/jayree/sfdx-plugin-source/compare/2.0.27...2.0.28) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump fast-xml-parser from 5.12.1 to 5.12.2 ([#1730](https://github.com/jayree/sfdx-plugin-source/issues/1730)) ([344f463](https://github.com/jayree/sfdx-plugin-source/commit/344f463a59163c2d7c06a083acbe8faf086085aa))
+
 ## [2.0.27](https://github.com/jayree/sfdx-plugin-source/compare/2.0.26...2.0.27) (2026-12-28)
 
 
