@@ -1,3 +1,10 @@
+## [2.0.26](https://github.com/jayree/sfdx-plugin-source/compare/2.0.25...2.0.26) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([#1721](https://github.com/jayree/sfdx-plugin-source/issues/1721)) ([61a455f](https://github.com/jayree/sfdx-plugin-source/commit/61a455fa54366a746485093b5eba308214c82c0c))
+
 ## [2.0.25](https://github.com/jayree/sfdx-plugin-source/compare/2.0.24...2.0.25) (2026-12-28)
 
 
