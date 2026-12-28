@@ -1,3 +1,10 @@
+## [2.0.31](https://github.com/jayree/sfdx-plugin-source/compare/2.0.30...2.0.31) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump globby from 16.2.4 to 17.0.0 ([#1734](https://github.com/jayree/sfdx-plugin-source/issues/1734)) ([2dfe889](https://github.com/jayree/sfdx-plugin-source/commit/2dfe889a2230b0e8d78ac39cdcb7f6621fdf970a))
+
 ## [2.0.30](https://github.com/jayree/sfdx-plugin-source/compare/2.0.29...2.0.30) (2026-12-28)
 
 
