@@ -1,3 +1,10 @@
+## [2.0.27](https://github.com/jayree/sfdx-plugin-source/compare/2.0.26...2.0.27) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/source-tracking from 8.1.16 to 8.1.17 ([#1723](https://github.com/jayree/sfdx-plugin-source/issues/1723)) ([e2f2021](https://github.com/jayree/sfdx-plugin-source/commit/e2f2021317f1aaa8b9150ea948c1ec798b80722c))
+
 ## [2.0.26](https://github.com/jayree/sfdx-plugin-source/compare/2.0.25...2.0.26) (2026-12-28)
 
 
