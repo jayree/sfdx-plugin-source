@@ -1,3 +1,10 @@
+## [2.0.22](https://github.com/jayree/sfdx-plugin-source/compare/2.0.21...2.0.22) (2026-12-28)
+
+
+### Bug Fixes
+
+* use the org given with -o in the reset before retrieve hook ([#1728](https://github.com/jayree/sfdx-plugin-source/issues/1728)) ([3440b61](https://github.com/jayree/sfdx-plugin-source/commit/3440b61389b72177b1efef3625a35c7cdfce0f00))
+
 ## [2.0.21](https://github.com/jayree/sfdx-plugin-source/compare/2.0.20...2.0.21) (2026-12-27)
 
 
