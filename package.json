@@ -19,7 +19,7 @@
     "deep-object-diff": "^1.1.9",
     "fast-xml-parser": "^5.12.2",
     "fs-extra": "^11.4.0",
-    "globby": "^16.2.4",
+    "globby": "^17.0.0",
     "object-path": "^0.11.8",
     "tslib": "^2.9.1"
   },
