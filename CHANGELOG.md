@@ -1,3 +1,10 @@
+## [2.0.25](https://github.com/jayree/sfdx-plugin-source/compare/2.0.24...2.0.25) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/source-deploy-retrieve ([#1722](https://github.com/jayree/sfdx-plugin-source/issues/1722)) ([4df2c34](https://github.com/jayree/sfdx-plugin-source/commit/4df2c34682381bcdede7e8bcce3b13bdeb0f6afa))
+
 ## [2.0.24](https://github.com/jayree/sfdx-plugin-source/compare/2.0.23...2.0.24) (2026-12-28)
 
 
