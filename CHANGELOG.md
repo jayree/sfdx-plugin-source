@@ -1,3 +1,10 @@
+## [2.0.33](https://github.com/jayree/sfdx-plugin-source/compare/2.0.32...2.0.33) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump ansis from 4.6.1 to 4.6.2 ([#1739](https://github.com/jayree/sfdx-plugin-source/issues/1739)) ([cc65637](https://github.com/jayree/sfdx-plugin-source/commit/cc656375d7101f2a0a51406052e639604f58ae66))
+
 ## [2.0.32](https://github.com/jayree/sfdx-plugin-source/compare/2.0.31...2.0.32) (2026-12-29)
 
 
