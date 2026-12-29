@@ -2875,10 +2875,10 @@ ansis@^3.16.0, ansis@^3.17.0, ansis@^3.3.2:
   resolved "https://registry.yarnpkg.com/ansis/-/ansis-3.17.0.tgz#fa8d9c2a93fe7d1177e0c17f9eeb562a58a832d7"
   integrity sha512-0qWUglt9JEqLFr3w1I1pbrChn1grhaiAR2ocX1PP/flRmxgtwTzPFFFnfIlD6aMOLQZgSuCRlidD70lvx8yhzg==
 
-ansis@^4.6.1:
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/ansis/-/ansis-4.6.1.tgz#1bc659d127b02551875d3200e911bd25786a551c"
-  integrity sha512-9t65sqMkQmFgnUfOoohPxiS5Smax/Gl/u4QvNCupaKrjsy4w9Xx7/UIiSSePlFsLfYZgjkjOYFcCmXl3+1ReBg==
+ansis@^4.6.2:
+  version "4.6.2"
+  resolved "https://registry.yarnpkg.com/ansis/-/ansis-4.6.2.tgz#55202ef158abaa6ea7d8fcb0552d9f8e903f8aa9"
+  integrity sha512-6trINiWJ9ihLLBlRggiE7HRXYA9zHwjHuDiyeP7c6B1epqi5qRISfQ6E8DzVwM/TMl+MiqHIcKllX/SXwmBR4Q==
 
 any-base@^1.1.0:
   version "1.1.0"
